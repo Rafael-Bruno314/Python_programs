@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Jupyter
+.ipynb_checkpoints/
+# Drivers e perfis de navegador (baixados em tempo de execução)
+chromedriver.exe
+chromedriver
+chrome-profile/
+# Sistema operacional / editor
+.DS_Store
+Thumbs.db
+.vscode/
