@@ -1,0 +1,12 @@
+# Dependências externas usadas pelos scripts deste repositório
+# (levantadas dos imports reais; nem todo script precisa de todas)
+apryse-sdk
+markitdown
+matplotlib
+numpy
+pandas
+pypdf
+scipy
+selenium
+webdriver-manager
+yt-dlp
